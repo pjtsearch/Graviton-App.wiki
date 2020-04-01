@@ -1,6 +1,6 @@
 You can access the whole API from the entry function in your plugin.
 
-This still on work.
+This is a work in progress.
 
 Resources:
 * 🏃‍♀️ [RunningConfig](https://github.com/Graviton-Code-Editor/Graviton-App/wiki/running.config)

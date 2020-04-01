@@ -1,6 +1,6 @@
-StaticConfig is a reactive object with the user's configurations, such as theme preference. It also manages various events.
+StaticConfig is a reactive object with the user's configuration, such as their theme preference. It also manages various events.
 
-You can access it's data but I don't recommend you to modify them since they are user's preferences except it's really needed.
+You can access its data, but I don't recommend you modify them except if its really needed since they are the user's preferences.
 
 ```javascript
 function entry(API){

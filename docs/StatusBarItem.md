@@ -1,4 +1,4 @@
-A status bar item is the buttons you see on the bottom bar.
+A status bar item is one of the buttons you see on the bottom bar.
 
 You can create one like:
 
@@ -12,7 +12,7 @@ function entry(API){
 	})
 }
 ```
-The action function will be executed on the button click. It has the first argument as the click event.
+The action function will be executed when the button is clicked. The first argument is the click event.
 ```javascript
 function entry(API){
 	new API.StatusBarItem({
